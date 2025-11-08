@@ -1,0 +1,22 @@
+IN PRIN{
+FL o,z;
+SE(o=2004){
+RIT z;}
+ALT{
+MEN z=o+5;
+RIT VER;}
+CR OMAR;
+SE(o==z){
+CON;}
+IN y;
+SE(y==o|y==z){
+y=y*z;
+y++;
+z=x+z;
+z--;}
+SE(y=y E z=z){
+CON;}
+ALT{
+OMPI;}
+RIT 0;
+}
